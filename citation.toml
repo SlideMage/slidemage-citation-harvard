@@ -1,9 +1,14 @@
 # The SlideMage citation format package "harvard" (docs/CITATION_PACKAGE.md in SlideMage).
 id = "harvard"
 name = "Harvard"
-version = "1.0.0"
-requires_slidemage = ">=0.13.0"
+version = "1.0.1"
+requires_slidemage = ">=1.3"
 summary = "Harvard author-date citations and reference list in the form of Cite Them Right, on biblatex's authoryear style."
 author = "Stefan Palan"
 homepage = "https://github.com/SlideMage/slidemage-citation-harvard"
 license = "LPPL-1.3c-or-later"
+# The format's slides in the SlideMage manual (manual/, SlideMage 1.3 and later): its id block, then the
+# slides in deck order.
+manual_block = "5c"
+manual_slides = ["5ca-EN-Citation-Format-Harvard",
+                 "5cb-EN-Harvard-Reference-List"]
