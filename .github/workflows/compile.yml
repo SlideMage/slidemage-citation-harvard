@@ -1,0 +1,13 @@
+name: Compile
+
+# Compiles this package on a minimal TeX Live (SlideMage's own TeX needs plus this package's needs_tex), so a TeX
+# package it uses without declaring it fails here: SlideMage's reusable workflow, docs/CITATION_PACKAGE.md in SlideMage.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  compile:
+    uses: SlideMage/SlideMage/.github/workflows/package-compile.yml@main
